@@ -5,6 +5,8 @@ offline-verifiable evidence of what was requested, admitted, executed, and
 returned. It is built for operators, CI systems, and AI agents that need both
 a pre-execution decision and a durable receipt chain. UEG is not a sandbox.
 
+An open-source project by [Steven Kratushniak](https://github.com/stevenkratushniak-ctrl) at [FAST Industries](https://fastindustries.ai/ueg/?utm_source=github&utm_medium=repository&utm_campaign=ueg). [Explore the wider FAST Industries product portfolio](https://fastindustries.ai/products/?utm_source=github&utm_medium=repository&utm_campaign=ueg).
+
 ## Public release status
 
 `2.2.0-v3-candidate.2` is publicly available as an **unsigned Windows x64 and
